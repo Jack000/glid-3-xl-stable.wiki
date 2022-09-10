@@ -22,7 +22,7 @@ glid-3 upscale:
 
 ![astro500001](https://user-images.githubusercontent.com/2636509/189481271-6540d952-9201-4386-b4aa-c24a6248ad70.png)
 
-This being a diffusion model, the results can be a bit random and will be different for each random seed:
+This being a diffusion model, the results can be a bit random and will be different for each random seed (non-cherrypicked examples):
 
 ![astro500003](https://user-images.githubusercontent.com/2636509/189481328-d3b41440-526f-421f-b98f-fbb266aec852.png)
 ![astro500002](https://user-images.githubusercontent.com/2636509/189481330-2a752bab-6d3f-4e89-b487-2b9c71eb6145.png)
