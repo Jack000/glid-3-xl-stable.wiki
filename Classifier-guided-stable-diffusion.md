@@ -17,6 +17,20 @@ generated with same seed for each row, SD 1.4 ddim sampler for 100 steps with CF
 </td><td>
 <a href="https://user-images.githubusercontent.com/2636509/191012094-aa785d06-78c9-4d00-9129-ce15a3dc4efe.jpg" target="_blank"><img src="https://user-images.githubusercontent.com/2636509/191011450-46889bc8-0e91-4469-aaa8-30bc71ab29d7.png" alt="Elon Musk - anime" /></a>
 </td></tr>
+
+<tr><td>fantasy castle</td><td>
+<img src="https://user-images.githubusercontent.com/2636509/191062575-665ef2ff-012a-4868-a612-525839674892.png" alt="fantasy castle - default" />
+</td><td>
+<a href="https://user-images.githubusercontent.com/2636509/191062271-7e4e0769-47f4-4ff0-9157-a282c754284e.jpg" target="_blank">
+<img src="https://user-images.githubusercontent.com/2636509/191062709-fd601b40-5265-41e2-8ca9-2922ff6cb1bc.png" alt="fantasy castle - photograph" /></a>
+</td><td>
+<a href="https://user-images.githubusercontent.com/2636509/191062314-8677c4d9-7116-43fa-ac8a-ea880e50f3c0.jpg" target="_blank">
+<img src="https://user-images.githubusercontent.com/2636509/191062960-e47b4383-2775-4259-b1e6-57aac32ea53b.png" alt="fantasy castle - artistic" /></a>
+</td><td>
+<a href="https://user-images.githubusercontent.com/2636509/191062353-473684c1-af7a-4b0f-a306-c29b9020ef8f.jpg" target="_blank">
+<img src="https://user-images.githubusercontent.com/2636509/191063075-1347696f-bb9c-419a-95e3-ad709fc6a957.png" alt="fantasy castle - anime" /></a>
+</td></tr>
+
 </tbody>
 </table>
 
