@@ -1,6 +1,6 @@
 In addition to classifier free guidance, it's possible to use a latent-space classifier on top of stable diffusion for more consistent stylization. Here are some examples of classifier guided generations for 3 pretrained classifiers (aesthetic photo, digital art and anime). Training code is provided to train your own classifier.
 
-generated using SD 1.4 ddim sampler for 100 steps with CFG 7 (click on each image for non-cherry-picked results, classifier guidance scale 0->500 across each row)
+generated with same seed for each row, SD 1.4 ddim sampler for 100 steps with CFG 7 (click on each image for non-cherry-picked results, classifier guidance scale 0->500 across each row)
 
 <table>
 <thead>
@@ -20,7 +20,7 @@ generated using SD 1.4 ddim sampler for 100 steps with CFG 7 (click on each imag
 </tbody>
 </table>
 
-The classifier is trained for binary classification, with the stylized images labelled as 1 and LAION images labelled as 0. This technique does not require text-image pairs but only two classes of images.
+The classifier is trained for binary classification, with the stylized images labelled as 1 and LAION images labelled as 0. This technique does not require text-image pairs but only two classes of images. It works a bit better when the prompt is aligned with the classifier instead of against it.
 
 why might you want to use a classifier in addition to CFG?
 
