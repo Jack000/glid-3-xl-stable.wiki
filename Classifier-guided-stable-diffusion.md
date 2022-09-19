@@ -2,6 +2,23 @@ In addition to classifier free guidance, it's possible to use a latent-space cla
 
 generated using SD 1.4 ddim sampler for 100 steps with CFG 7 (click on each image for non-cherry-picked results, classifier guidance scale 0->500 across each row)
 
+<table>
+<thead>
+<tr><th>Prompt</th><th>Stable diffusion</th><th>Photo classifier</th><th>Art classifier</th><th>Anime classifier</th></tr>
+</thead>
+<tbody>
+<tr><td>anime Elon Musk</td><td>
+<img src="https://user-images.githubusercontent.com/2636509/191011247-6600439e-f638-4e52-a30a-2d5e6e699fda.png" alt="Elon Musk - default" /></td><td>
+<a href="https://user-images.githubusercontent.com/2636509/191012449-0a45e3c7-af4b-41ad-9547-9c2834ca04d9.jpg" target="_blank">
+<img src="https://user-images.githubusercontent.com/2636509/191011293-f6978aae-5eb1-4265-aa1b-dab6beaa93d0.png" alt="Elon Musk - photograph" /></a>
+</td><td>
+<a href="https://user-images.githubusercontent.com/2636509/191012608-afc5744a-dac9-4416-a456-133040c3616f.jpg" target="_blank">
+<img src="https://user-images.githubusercontent.com/2636509/191011388-5cca69ab-e905-4c6e-b346-1e598674feaf.png" alt="Elon Musk - artistic" /></a>
+</td><td>
+<a href="https://user-images.githubusercontent.com/2636509/191012094-aa785d06-78c9-4d00-9129-ce15a3dc4efe.jpg" target="_blank"><img src="https://user-images.githubusercontent.com/2636509/191011450-46889bc8-0e91-4469-aaa8-30bc71ab29d7.png" alt="Elon Musk - anime" /></a>
+</td></tr>
+</tbody>
+</table>
 
 The classifier is trained for binary classification, with the stylized images labelled as 1 and LAION images labelled as 0. This technique does not require text-image pairs but only two classes of images.
 
