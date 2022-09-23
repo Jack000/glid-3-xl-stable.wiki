@@ -1,12 +1,16 @@
 Diffusion models are capable of inpainting by default, but in general this type of inpainting will have the problem of exposure bias - sometimes the output will completely ignore the image context and purely use the text context.
 
-This inpainting/outpainting model is based on SD 1.4, trained for inpainting for an additional 100k steps at a batch size of 256.
+This custom-trained inpainting/outpainting model is based on SD 1.4, finetuned for an additional 100k steps at a batch size of 256.
+
+Code and example CLI commands for inpainting can be found at the main readme: https://github.com/Jack000/glid-3-xl-stable
 
 source image:
 
 ![guy](https://user-images.githubusercontent.com/2636509/191884236-19862780-13dc-4307-85e5-5111d56096f8.jpg)
 
 photo by Thái An via unsplash: https://unsplash.com/photos/zTaHFYuQPZM
+
+non-cherrypicked results:
 
 prompt: "a cybernetic cyberpunk man"
 
