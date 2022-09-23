@@ -1,0 +1,31 @@
+Diffusion models are capable of inpainting by default, but in general this type of inpainting will have the problem of exposure bias - sometimes the output will completely ignore the image context and purely use the text context.
+
+This inpainting/outpainting model is based on SD 1.4, trained for inpainting for an additional 100k steps at a batch size of 256.
+
+source image:
+
+![guy](https://user-images.githubusercontent.com/2636509/191884236-19862780-13dc-4307-85e5-5111d56096f8.jpg)
+
+photo by Thái An via unsplash: https://unsplash.com/photos/zTaHFYuQPZM
+
+prompt: "a cybernetic cyberpunk man"
+
+automatic1111 inpainting:
+
+![inpaint-auto](https://user-images.githubusercontent.com/2636509/191884389-23382198-5773-4ec3-ab4d-0b6562cfb982.jpg)
+
+glid-3 inpainting:
+
+![inpaint](https://user-images.githubusercontent.com/2636509/191884414-4b403c15-6b59-4192-84f9-50178b6dbbff.jpg)
+
+outpainting prompt: "a man wearing a sharp suit"
+
+automatic1111 outpainting:
+
+![outpaint-auto](https://user-images.githubusercontent.com/2636509/191885983-30d4788e-3adf-4b7e-ad8c-8d4678bd8d77.jpg)
+
+glid-3 outpainting:
+
+![outpaint](https://user-images.githubusercontent.com/2636509/191885995-b95558eb-19a3-4801-b88c-bbf984d60cfb.jpg)
+
+note: for best outpainting results, erase hard edges with the brush tool
