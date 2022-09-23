@@ -14,21 +14,25 @@ non-cherrypicked results:
 
 prompt: "a cybernetic cyberpunk man"
 
-automatic1111 inpainting:
+automatic1111 inpainting (0.75 denoising strength):
 
 ![inpaint-auto](https://user-images.githubusercontent.com/2636509/191884389-23382198-5773-4ec3-ab4d-0b6562cfb982.jpg)
 
-glid-3 inpainting:
+automatic1111 inpainting (1.0 denoising strength):
+
+![inpaint-auto-1](https://user-images.githubusercontent.com/2636509/191887314-da399073-49d5-45c1-8009-2344feb59334.jpg)
+
+glid-3 inpainting (1.0 denoising strength):
 
 ![inpaint](https://user-images.githubusercontent.com/2636509/191884414-4b403c15-6b59-4192-84f9-50178b6dbbff.jpg)
 
 outpainting prompt: "a man wearing a sharp suit"
 
-automatic1111 outpainting:
+automatic1111 outpainting (0.75 denoising strength):
 
 ![outpaint-auto](https://user-images.githubusercontent.com/2636509/191885983-30d4788e-3adf-4b7e-ad8c-8d4678bd8d77.jpg)
 
-glid-3 outpainting:
+glid-3 outpainting (1.0 denoising strength):
 
 ![outpaint](https://user-images.githubusercontent.com/2636509/191885995-b95558eb-19a3-4801-b88c-bbf984d60cfb.jpg)
 
