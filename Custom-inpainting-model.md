@@ -10,19 +10,19 @@ source image:
 
 photo by Thái An via unsplash: https://unsplash.com/photos/zTaHFYuQPZM
 
-non-cherrypicked results:
+A comparison between trained and untrained inpainting methods - non-cherrypicked results:
 
 prompt: "a cybernetic cyberpunk man"
 
-automatic1111 inpainting (0.75 denoising strength):
+automatic1111 inpainting (base SD 1.4 inpainting, no additional training. 0.75 denoising strength):
 
 ![inpaint-auto](https://user-images.githubusercontent.com/2636509/191884389-23382198-5773-4ec3-ab4d-0b6562cfb982.jpg)
 
-automatic1111 inpainting (1.0 denoising strength):
+automatic1111 inpainting (base SD 1.4 inpainting, no additional training. 1.0 denoising strength):
 
 ![inpaint-auto-1](https://user-images.githubusercontent.com/2636509/191887314-da399073-49d5-45c1-8009-2344feb59334.jpg)
 
-glid-3 inpainting (1.0 denoising strength):
+glid-3 inpainting (custom-trained model, 1.0 denoising strength):
 
 ![inpaint](https://user-images.githubusercontent.com/2636509/191884414-4b403c15-6b59-4192-84f9-50178b6dbbff.jpg)
 
